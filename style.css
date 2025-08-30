@@ -1,0 +1,75 @@
+body {
+  background: linear-gradient(120deg, #f0f8ff 60%, #e0f7fa 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+main {
+  max-width: 400px;
+}
+body {
+  background: linear-gradient(120deg, #e0f7fa 60%, #f0f8ff 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.login-container {
+  background: #fff;
+  padding: 32px 28px;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #b2dfdb55;
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+.profile-pic {
+  width: 90px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px #008cba33;
+}
+h2 {
+  color: #005f73;
+  margin-bottom: 18px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+input[type="text"],
+input[type="password"] {
+  padding: 10px;
+  border: 1px solid #b2dfdb;
+  border-radius: 8px;
+  font-size: 1em;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #008cba;
+}
+button {
+  background: #008cba;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+button:hover {
+  background: #005f73;
+}
+.login-footer {
+  margin-top: 18px;
+  font-size: 0.95em;
+  color: #888;
+}
